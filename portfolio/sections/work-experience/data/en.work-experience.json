@@ -9,12 +9,12 @@
                 "name": "NVIDIA",
                 "location": "Pune, India",
                 "industry": "Semiconductors",
-                "domain": "Automation, Gaming"
+                "domain": "Applied AI, Platform Engineering"
             },
             "positions": [
                 {
-                    "id": "senior-engineer-tools",
-                    "profile": "Senior Engineer - Tools",
+                    "id": "senior-software-engineer",
+                    "profile": "Senior Software Engineer",
                     "fromDate": "Jun 2026",
                     "toDate": "*",
                     "description": ""

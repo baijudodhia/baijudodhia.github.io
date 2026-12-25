@@ -1,10 +1,10 @@
 <!doctype html>
 <html
-  lang="en"
+  lang="en-IN"
   data-theme="light"
 >
   <head>
-    <!-- If javascript is disabled in browser then show Simple Portfolio without any scripts -->
+    <!-- If JavaScript is disabled, redirect to the JavaScript requirement page -->
     <noscript>
       <meta
         http-equiv="refresh"
@@ -13,127 +13,176 @@
     </noscript>
 
     <!-- PWA Support -->
-    <!-- Link to Manifest File -->
     <link
       rel="manifest"
       href="./assets/pwa-manifest.json"
     />
 
-    <!-- Meta tags -->
+    <!-- Character Encoding & Viewport -->
     <meta charset="utf-8" />
     <meta
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
       name="viewport"
     />
+
+    <!-- Primary Metadata -->
     <meta
       name="author"
       content="Baiju Dodhia"
-    />
-    <meta
-      name="color-scheme"
-      content="light"
     />
     <meta
       name="copyright"
       content="Baiju Dodhia"
     />
     <meta
-      name="description"
-      content="Senior Engineer at NVIDIA building tools and frameworks across GPUs, AI and agentic AI, from GeForce gaming to automation at scale. Platform & Backend Engineer with a background in resilient, multi-tenant systems for FinTech and regulated domains, focused on scalable architecture, infrastructure reliability and high-trust system design."
-    />
-    <meta
       name="designer"
       content="Baiju Dodhia"
-    />
-    <meta
-      name="geo.region"
-      content="IN"
-    />
-    <meta
-      name="keywords"
-      content="baiju dodhia, software engineer, technology, platform, backend, engineer, fintech, regulated, domains, scalable, architecture, infrastructure, reliability, high-trust, system, design, senior engineer, nvidia, gpu, gpus, gpu computing, ai, artificial intelligence, agentic ai, ai agents, generative ai, machine learning, llm, geforce, geforce gaming, gaming, cloud gaming, automation, automations at scale, automation at scale, distributed systems, scalable systems, multi-tenant, saas, cloud, devops, microservices, python, developer tools, tools engineer, automation frameworks, frameworks, software development"
-    />
-    <meta
-      name="language"
-      content="EN"
     />
     <meta
       name="owner"
       content="Baiju Dodhia"
     />
-    <meta
-      name="robots"
-      content="INDEX, FOLLOW"
-    />
-    <title>Baiju Dodhia | Senior Engineer</title>
 
-    <!-- Open Graph / Facebook -->
     <meta
-      name="og:locality"
-      content="Mumbai"
+      name="color-scheme"
+      content="light"
     />
     <meta
-      name="og:region"
+      name="theme-color"
+      content="#ffffff"
+    />
+
+    <!-- Geographic Metadata -->
+    <meta
+      name="geo.region"
       content="IN"
     />
+
+    <!-- Search Engine Metadata -->
     <meta
-      name="og:title"
+      name="description"
+      content="A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains."
+    />
+
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+
+    <!-- Primary SEO Title -->
+    <title>Baiju Dodhia | Senior Software Engineer at NVIDIA</title>
+
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://baijudodhia.github.io/"
+    />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta
+      property="og:type"
+      content="website"
+    />
+    <meta
+      property="og:site_name"
       content="Baiju Dodhia"
     />
     <meta
-      property="og:description"
-      content="Senior Engineer at NVIDIA building tools and frameworks across GPUs, AI and agentic AI, from GeForce gaming to automation at scale. Platform & Backend Engineer with a background in resilient, multi-tenant systems for FinTech and regulated domains, focused on scalable architecture, infrastructure reliability and high-trust system design."
+      property="og:title"
+      content="Baiju Dodhia | Senior Software Engineer at NVIDIA"
     />
     <meta
-      property="og:image"
-      content="https://baijudodhia.github.io/assets/favicons/favicon-32x32.png"
+      property="og:description"
+      content="A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains."
     />
     <meta
       property="og:locale"
       content="en_IN"
     />
     <meta
-      property="og:site_name"
-      content="Baiju Dodhia | Senior Engineer"
-    />
-    <meta
-      property="og:title"
-      content="Baiju Dodhia | Senior Engineer"
-    />
-    <meta
-      property="og:type"
-      content="website"
-    />
-    <meta
       property="og:url"
       content="https://baijudodhia.github.io/"
     />
 
-    <!-- Twitter -->
+    <!-- X / Twitter Cards -->
     <meta
-      property="twitter:card"
-      content="summary_large_image"
+      name="twitter:site"
+      content="@baijudodhia"
     />
     <meta
-      property="twitter:description"
-      content="Baiju Dodhia, Senior Engineer at NVIDIA. Building tools and frameworks across GPUs, AI and agentic AI, from GeForce gaming to automation at scale."
+      name="twitter:card"
+      content="summary"
     />
     <meta
-      property="twitter:image"
-      content="https://baijudodhia.github.io/assets/favicons/favicon-32x32.png"
+      name="twitter:title"
+      content="Baiju Dodhia | Senior Software Engineer at NVIDIA"
     />
     <meta
-      property="twitter:site"
-      content="https://baijudodhia.github.io/"
+      name="twitter:description"
+      content="A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains."
     />
-    <meta
-      property="twitter:title"
-      content="Baiju Dodhia"
-    />
-    <meta
-      property="twitter:url"
-      content="https://baijudodhia.github.io/"
-    />
+
+    <!-- Person, ProfilePage & Technical Blog Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://baijudodhia.github.io/#profile",
+            "url": "https://baijudodhia.github.io/",
+            "name": "Baiju Dodhia | Senior Software Engineer at NVIDIA",
+            "inLanguage": "en-IN",
+            "mainEntity": {
+              "@id": "https://baijudodhia.github.io/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://baijudodhia.github.io/#person",
+            "name": "Baiju Dodhia",
+            "url": "https://baijudodhia.github.io/",
+            "jobTitle": "Senior Software Engineer",
+            "description": "A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains.",
+            "mainEntityOfPage": {
+              "@id": "https://baijudodhia.github.io/#profile"
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "NVIDIA",
+              "url": "https://www.nvidia.com/"
+            },
+            "knowsAbout": [
+              "Applied AI",
+              "Platform Engineering",
+              "Semiconductors",
+              "Backend Engineering",
+              "Software Engineering",
+              "Agentic AI",
+              "SaaS Platforms",
+              "Python",
+              "JavaScript",
+              "Microservices",
+              "Multi-Tenant Architecture",
+              "Cloud Architecture",
+              "FinTech",
+              "KYC Platforms"
+            ],
+            "sameAs": ["https://www.linkedin.com/in/baijudodhia/", "https://github.com/baijudodhia", "https://peerlist.io/baijudodhia", "https://x.com/baijudodhia"]
+          },
+          {
+            "@type": "Blog",
+            "@id": "https://thetechdope.blogspot.com/#blog",
+            "name": "The Tech Dope",
+            "url": "https://thetechdope.blogspot.com/",
+            "sameAs": ["https://baijudodhia.github.io/blog/"],
+            "author": {
+              "@id": "https://baijudodhia.github.io/#person"
+            }
+          }
+        ]
+      }
+    </script>
 
     <!-- Favicon -->
     <link
@@ -153,13 +202,10 @@
       sizes="32x32"
       href="https://baijudodhia.github.io/assets/favicons/favicon-32x32.png"
     />
+
     <meta
       name="msapplication-TileColor"
       content="#da532c"
-    />
-    <meta
-      name="theme-color"
-      content="#ffffff"
     />
 
     <!-- Fonts -->
@@ -177,6 +223,7 @@
       rel="stylesheet"
     />
 
+    <!-- Core Library -->
     <link
       rel="stylesheet"
       href="./lib/dist/index.min.css"
@@ -186,12 +233,12 @@
       src="./lib/dist/index.min.js"
     ></script>
 
+    <!-- Portfolio -->
     <link
       rel="stylesheet"
       href="./portfolio/index.css"
     />
     <script
-      sync
       type="module"
       src="./portfolio/index.js"
     ></script>
@@ -313,10 +360,10 @@
                     style="color: var(--color-primary); border: none !important; padding: 0.25rem 0.5rem; height: max-content"
                     tooltip-html="
                       <div style='padding: 1rem;'>
-                        <app-text text='Google' style='padding-bottom: 1rem' appearance='link' href='https://www.google.com/search?q=%22Baiju%C2%A0Dodhia%22%C2%A0OR%C2%A0%22baijudodhia%22' variant='link' style='cursor: pointer;'></app-text>
-                        <app-text text='Bing' style='padding-bottom: 1rem' appearance='link' href='https://www.bing.com/search?q=%22Baiju%C2%A0Dodhia%22%C2%A0OR%C2%A0%22baijudodhia%22' variant='link' style='cursor: pointer;'></app-text>
-                        <app-text text='Brave' style='padding-bottom: 1rem' appearance='link' href='https://search.brave.com/search?q=baijudodhia' variant='link' style='cursor: pointer;'></app-text>
-                        <app-text text='DuckDuckGo' appearance='link' href='https://duckduckgo.com/?q=Baiju%C2%A0Dodhia&ia=web' variant='link' style='cursor: pointer;'></app-text>
+                        <app-text text='Google' style='padding-bottom: 1rem; cursor: pointer;' appearance='link' href='https://www.google.com/search?q=%22Baiju%C2%A0Dodhia%22%C2%A0OR%C2%A0%22baijudodhia%22' variant='link'></app-text>
+                        <app-text text='Bing' style='padding-bottom: 1rem; cursor: pointer;' appearance='link' href='https://www.bing.com/search?q=%22Baiju%C2%A0Dodhia%22%C2%A0OR%C2%A0%22baijudodhia%22' variant='link'></app-text>
+                        <app-text text='Brave' style='padding-bottom: 1rem; cursor: pointer;' appearance='link' href='https://search.brave.com/search?q=baijudodhia' variant='link'></app-text>
+                        <app-text text='DuckDuckGo' style='cursor: pointer;' appearance='link' href='https://duckduckgo.com/?q=Baiju%C2%A0Dodhia&ia=web' variant='link'></app-text>
                       </div>
                     "
                     tooltip-trigger="focusin"
@@ -326,7 +373,7 @@
                 </div>
                 <app-text
                   style="font-weight: bold"
-                  text="Platform &amp; Backend Engineer building resilient, multi-tenant systems. Focused on scalable architecture, infrastructure reliability, and high-trust system design."
+                  text="Focused on Applied AI and Platform Engineering, bringing experience in building scalable software systems across fintech and regulated domains."
                   size="l"
                 ></app-text>
                 <div
@@ -335,7 +382,7 @@
                 >
                   <app-text
                     size="l"
-                    text="Currently working as Senior Engineer at"
+                    text="Currently working as Senior Software Engineer at"
                   ></app-text>
                   <app-text
                     size="l"
@@ -371,11 +418,11 @@
                   <div class="section-what_i_do-body-left">
                     <app-text
                       size="l"
-                      text="I design and lead platform and backend systems in fintech and regulated environments, focused on resilient architectures, multi-tenant SaaS, and infrastructure reliability at scale."
+                      text="I work across platform engineering and backend development, with a focus on system architecture, automation, and building reliable software systems. My experience spans fintech and regulated environments, including multi-tenant SaaS and KYC platforms."
                     ></app-text>
                     <app-text
                       size="l"
-                      text="My work centers on scalable system design, high-trust engineering practices, and clear, durable architectural decisions. I focus on building strong foundations, automation, and well-defined service patterns that enable teams to move fast without compromising reliability."
+                      text="My approach emphasizes sound architectural decisions, maintainable engineering practices, and scalable solutions that strengthen system reliability, operational efficiency, and long-term sustainability."
                     ></app-text>
                   </div>
                   <div class="section-what_i_do-body-right">
@@ -470,7 +517,7 @@
                     appearance="primary"
                     style="height: 100%"
                     header="<app-text style='font-weight: bold; padding: 0px; height: auto !important;' size='l' text='Databases'></app-text>"
-                    body="<div><app-text text='PostgreSQL, ScyllaDB, DynamoDB, MongoDB, MySQL, Firebase'></app-text></div>"
+                    body="<div><app-text text='PostgreSQL, ScyllaDB, DynamoDB, MongoDB, MySQL, Firebase, Redis'></app-text></div>"
                   ></app-card>
                   <app-card
                     appearance="primary"
@@ -537,13 +584,13 @@
                         </div>
                         <div style='display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 0.5rem;'>
                             <div>
-                                <app-text size='l' text='Senior Engineer - Tools'></app-text>
+                                <app-text size='l' text='Senior Software Engineer'></app-text>
                                 <app-text size='s' text='Jun 2026 - Present' style='font-weight: normal;'></app-text>
                             </div>
                             <div class='workexp-highlights-container' style='display: flex; flex-direction: row; flex-wrap: wrap; align-items: stretch; justify-content: flex-start; gap: 0.5rem; width: 100%;'>
                                 <app-button label='NVIDIA' icon-left='fa fa-building' size='s' appearance='tertiary' disabled='true' shape='rounded'></app-button>
                                 <app-button label='Pune, India' icon-left='fas fa-map-marker-alt' size='s' appearance='tertiary' disabled='true' shape='rounded'></app-button>
-                                <app-button label='Automation, Gaming' icon-left='fas fa-tasks' size='s' appearance='tertiary' disabled='true' shape='rounded'></app-button>
+                                <app-button label='Applied AI, Platform Engineering' icon-left='fas fa-tasks' size='s' appearance='tertiary' disabled='true' shape='rounded'></app-button>
                                 <app-button label='Semiconductors' icon-left='fas fa-industry' size='s' appearance='tertiary' disabled='true' shape='rounded'></app-button>
                             </div>
                         </div>
@@ -674,39 +721,43 @@
                     appearance="primary"
                     style="height: 100%"
                     header="<app-text style='font-weight: bold; padding: 0px; height: auto !important;' size='l' text='photoml'></app-text>"
-                    body="<div><app-text style='font-weight: normal' text='Android Image Gallery app with Machine Learning features such as Facial Recognition, OCR, Barcode and Label Detection. Built in Android Studio using Java, Glide and Firebase ML-Kit.'></app-text></div>"
+                    body="<div><app-text style='font-weight: normal' text='Android image-gallery application with machine-learning features including facial recognition, OCR, barcode and label detection. Built using Android Studio, Java, Glide and Firebase ML Kit.'></app-text></div>"
                     footer="<div style='display: flex; flex-direction: row; align-items: center; justify-content: space-between; width: 100%'><app-button label='code' appearance='secondary' icon-right='fa fa-github' type='link' href='https://github.com/baijudodhia/photoml'></app-button></div>"
                   ></app-card>
                   <app-card
                     appearance="primary"
                     style="height: 100%"
                     header="<app-text style='font-weight: bold; padding: 0px; height: auto !important;' size='l' text='summarise'></app-text>"
-                    body="<div><app-text style='font-weight: normal' text='Gmail Extension which generates a max 3-line summary of a thread.'></app-text></div>"
+                    body="<div><app-text style='font-weight: normal' text='Gmail extension that generates a summary of an email thread in up to three lines.'></app-text></div>"
                     footer="<div style='display: flex; flex-direction: row; align-items: center; justify-content: space-between; width: 100%'><app-button label='code' appearance='secondary' icon-right='fa fa-github' type='link' href='https://github.com/baijudodhia/email-summarise'></app-button><app-button label='live' appearance='secondary' icon-right='fas fa-external-link-square-alt' type='link' href='https://baijudodhia.github.io/email-summarise/'></app-button></div>"
                   ></app-card>
                   <app-card
                     appearance="primary"
                     style="height: 100%"
                     header="<app-text style='font-weight: bold; padding: 0px; height: auto !important;' size='l' text='img-geometric-transformation'></app-text>"
-                    body="<div><app-text style='font-weight: normal' text='A python script to perform Geometric Transformation on Image File such as Perspective change, Zoom In/Out, Translate, Scale, Shear, Rotate and Flip.'></app-text></div>"
+                    body="<div><app-text style='font-weight: normal' text='Python script for geometric image transformations, including perspective changes, zoom, translation, scaling, shearing, rotation and flipping.'></app-text></div>"
                     footer="<div style='display: flex; flex-direction: row; align-items: center; justify-content: space-between; width: 100%'><app-button label='code' appearance='secondary' icon-right='fa fa-github' type='link' href='https://github.com/baijudodhia/img-geometric-transformation'></app-button><app-button label='live' appearance='secondary' icon-right='fas fa-external-link-square-alt' type='link' href='https://colab.research.google.com/drive/1xt1oV4b_egSAQjk9HbDGl9bes_j8NR8Z?usp=sharing'></app-button></div>"
                   ></app-card>
                   <app-card
                     appearance="primary"
                     style="height: 100%"
                     header="<app-text style='font-weight: bold; padding: 0px; height: auto !important;' size='l' text='designs'></app-text>"
-                    body="<div><app-text style='font-weight: normal' text='Multiple frontend website templates such as Blog, Online Store, Travel etc. built using only HTML, CSS and JS.'></app-text></div>"
+                    body="<div><app-text style='font-weight: normal' text='Collection of frontend website templates for blogs, online stores and travel websites, built using HTML, CSS and JavaScript.'></app-text></div>"
                     footer="<div style='display: flex; flex-direction: row; align-items: center; justify-content: space-between; width: 100%'><app-button label='code' appearance='secondary' icon-right='fa fa-github' type='link' href='https://github.com/baijudodhia/designs'></app-button><app-button label='live' appearance='secondary' icon-right='fas fa-external-link-square-alt' type='link' href='https://baijudodhia.github.io/designs/'></app-button></div>"
                   ></app-card>
                 </div>
               </div>
             </div>
 
-            <hr style="align-self: stretch; margin: 0px; border: none; border-top: 2px dashed var(--color-bw-text); height: 0px; background-color: transparent" />
+            <hr
+              id="insights-divider"
+              style="align-self: stretch; margin: 0px; border: none; border-top: 2px dashed var(--color-bw-text); height: 0px; background-color: transparent"
+            />
 
             <div
               class="section-group"
               id="insights"
+              hidden
               data-search-label="Insights"
             >
               <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; font-weight: bold; width: 100%">
@@ -726,6 +777,8 @@
                 </div>
                 <div
                   id="blog-posts-container"
+                  aria-live="polite"
+                  aria-busy="true"
                   class="section-blogs"
                 ></div>
               </div>
@@ -733,46 +786,92 @@
 
             <script>
               function generateBlogPostsHTML(data) {
-                const posts = (data.feed.entry || []).slice(0, 3);
+                const posts = (data?.feed?.entry || []).slice(0, 3);
                 const container = document.createElement("div");
 
+                function getSafeHttpsUrl(value, allowedHosts = []) {
+                  if (!value) return null;
+
+                  try {
+                    const url = new URL(value);
+
+                    if (url.protocol !== "https:") return null;
+
+                    if (allowedHosts.length > 0 && !allowedHosts.includes(url.hostname)) {
+                      return null;
+                    }
+
+                    return url.href;
+                  } catch {
+                    return null;
+                  }
+                }
+
                 posts.forEach((post, index) => {
-                  const title = post.title.$t;
-                  const publishDate = new Date(post.published.$t).toLocaleDateString("en-US", {
-                    year: "numeric",
-                    month: "long",
-                    day: "numeric",
-                  });
-                  const url = `${post.link.find((link) => link.rel === "alternate")?.href}?utm_source=baijudodhia.github.io&utm_medium=website`;
-                  const summary = post.summary.$t.split("\n\n")[0];
+                  try {
+                    const title = post?.title?.$t?.trim() || "Untitled post";
+                    const published = post?.published?.$t;
 
-                  // Get full size image URL from content
-                  let thumbnail;
-                  if (post.content?.$t) {
-                    const imgMatch = post.content.$t.match(/<img[^>]+src="([^">]+)"/);
-                    thumbnail = imgMatch?.[1];
-                  }
+                    const date = published ? new Date(published) : null;
 
-                  // Fallbacks in order
-                  if (!thumbnail && post?.media$thumbnail?.url) {
-                    thumbnail = post.media$thumbnail.url.replace("/s72-c/", "/s800/");
-                  } else if (!thumbnail) {
-                    thumbnail = post?.media$thumbnail?.url || "https://baijudodhia.github.io/blog/assets/social-media-preview/social-preview-v3.png";
-                  }
+                    const publishDate =
+                      date && !Number.isNaN(date.getTime())
+                        ? date.toLocaleDateString("en-IN", {
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric",
+                          })
+                        : "Date unavailable";
 
-                  // Create card element
-                  const card = document.createElement("app-card");
-                  card.setAttribute("id", `blog${index + 1}`);
-                  card.setAttribute("appearance", "primary");
-                  card.setAttribute("shape", "curved");
-                  card.setAttribute("style", "height: 100%");
+                    // Resolve and validate the article URL.
+                    const articleLink = post?.link?.find((link) => link.rel === "alternate")?.href;
 
-                  // Create body content
-                  const bodyContainer = document.createElement("div");
+                    const safeArticleUrl = getSafeHttpsUrl(articleLink, ["thetechdope.blogspot.com"]);
 
-                  // Create style element
-                  const style = document.createElement("style");
-                  style.textContent = `
+                    if (!safeArticleUrl) {
+                      console.warn("Skipping Blogger post with invalid URL:", title);
+                      return;
+                    }
+
+                    const articleUrl = new URL(safeArticleUrl);
+
+                    articleUrl.searchParams.set("utm_source", "baijudodhia.github.io");
+                    articleUrl.searchParams.set("utm_medium", "website");
+
+                    // Extract thumbnail from post content.
+                    let thumbnail;
+
+                    if (post?.content?.$t) {
+                      const parser = new DOMParser();
+                      const parsedContent = parser.parseFromString(post.content.$t, "text/html");
+
+                      thumbnail = parsedContent.querySelector("img")?.getAttribute("src");
+                    }
+
+                    // Use Blogger thumbnail as fallback.
+                    if (!thumbnail && post?.media$thumbnail?.url) {
+                      thumbnail = post.media$thumbnail.url.replace(/\/s72-c\//, "/s800/");
+                    }
+
+                    // Use the blog's social preview as final fallback.
+                    const fallbackImage = "https://baijudodhia.github.io/blog/assets/social-media-preview/social-preview-v3.png";
+
+                    const safeThumbnail = getSafeHttpsUrl(thumbnail) || getSafeHttpsUrl(fallbackImage);
+
+                    // Create card.
+                    const card = document.createElement("app-card");
+
+                    card.setAttribute("id", `blog${index + 1}`);
+                    card.setAttribute("appearance", "primary");
+                    card.setAttribute("shape", "curved");
+                    card.setAttribute("style", "height: 100%");
+
+                    // Create body.
+                    const bodyContainer = document.createElement("div");
+
+                    // Create style element
+                    const style = document.createElement("style");
+                    style.textContent = `
                     .image-container {
                       aspect-ratio: 21 / 8;
                       width: 100%;
@@ -794,88 +893,216 @@
                       margin-bottom: var(--space-m);
                     }
                   `;
-                  bodyContainer.appendChild(style);
+                    bodyContainer.appendChild(style);
 
-                  // Create thumbnail image
-                  const img = document.createElement("img");
-                  img.className = "image-container";
-                  img.src = thumbnail;
-                  bodyContainer.appendChild(img);
+                    // Thumbnail.
+                    if (safeThumbnail) {
+                      const img = document.createElement("img");
 
-                  // Create date text
-                  const dateText = document.createElement("app-text");
-                  dateText.setAttribute("text", publishDate);
-                  dateText.setAttribute("icon-left", "fa fa-calendar-check-o");
-                  dateText.setAttribute("size", "s");
-                  dateText.setAttribute("style", "font-weight: normal; padding: var(--space-xs) 0rem; height: auto !important;");
-                  bodyContainer.appendChild(dateText);
+                      img.className = "image-container";
+                      img.src = safeThumbnail;
+                      img.loading = "lazy";
+                      img.decoding = "async";
+                      img.alt = title;
 
-                  // Create title text
-                  const titleText = document.createElement("app-text");
-                  titleText.setAttribute("style", "font-weight: bold; padding: var(--space-xs) 0rem; height: auto !important;");
-                  titleText.setAttribute("size", "m");
-                  titleText.setAttribute("text", title);
-                  bodyContainer.appendChild(titleText);
+                      bodyContainer.appendChild(img);
+                    }
 
-                  // Create categories
-                  if (post.category) {
-                    const categoriesContainer = document.createElement("div");
-                    categoriesContainer.setAttribute("style", "display: flex; flex-direction: row; flex-wrap: wrap; gap: 0.5rem; padding: var(--space-xs) 0;");
+                    // Publish date.
+                    const dateText = document.createElement("app-text");
 
-                    post.category.forEach((cat) => {
-                      const categoryButton = document.createElement("app-button");
-                      categoryButton.setAttribute("label", cat.term);
-                      categoryButton.setAttribute("appearance", "tertiary");
-                      categoryButton.setAttribute("size", "xs");
-                      categoryButton.setAttribute("type", "link");
-                      categoryButton.setAttribute("href", `https://thetechdope.blogspot.com/search/label/${cat.term}?utm_source=baijudodhia.github.io&utm_medium=website`);
-                      categoriesContainer.appendChild(categoryButton);
-                    });
+                    dateText.setAttribute("text", publishDate);
+                    dateText.setAttribute("icon-left", "fa fa-calendar-check-o");
+                    dateText.setAttribute("size", "s");
+                    dateText.setAttribute("style", "font-weight: normal; padding: var(--space-xs) 0rem; height: auto !important;");
 
-                    bodyContainer.appendChild(categoriesContainer);
+                    bodyContainer.appendChild(dateText);
+
+                    // Post title.
+                    const titleText = document.createElement("app-text");
+                    titleText.setAttribute("style", "font-weight: bold; padding: var(--space-xs) 0rem; height: auto !important;");
+                    titleText.setAttribute("size", "m");
+                    titleText.setAttribute("text", title);
+
+                    bodyContainer.appendChild(titleText);
+
+                    // Categories.
+                    if (Array.isArray(post.category) && post.category.length > 0) {
+                      const categoriesContainer = document.createElement("div");
+
+                      categoriesContainer.setAttribute("style", "display: flex; flex-direction: row; flex-wrap: wrap; gap: 0.5rem; padding: var(--space-xs) 0;");
+
+                      post.category.forEach((category) => {
+                        const term = category?.term?.trim();
+
+                        if (!term) return;
+
+                        const categoryButton = document.createElement("app-button");
+
+                        const categoryUrl = new URL(`/search/label/${encodeURIComponent(term)}`, "https://thetechdope.blogspot.com");
+
+                        categoryUrl.searchParams.set("utm_source", "baijudodhia.github.io");
+                        categoryUrl.searchParams.set("utm_medium", "website");
+
+                        categoryButton.setAttribute("label", term);
+                        categoryButton.setAttribute("appearance", "tertiary");
+                        categoryButton.setAttribute("size", "xs");
+                        categoryButton.setAttribute("type", "link");
+                        categoryButton.setAttribute("href", categoryUrl.href);
+
+                        categoriesContainer.appendChild(categoryButton);
+                      });
+
+                      bodyContainer.appendChild(categoriesContainer);
+                    }
+
+                    card.setAttribute("body", bodyContainer.innerHTML);
+
+                    // Footer.
+                    const footerContainer = document.createElement("div");
+                    const buttonContainer = document.createElement("div");
+
+                    buttonContainer.setAttribute("style", "display: inline-flex; flex-direction: row; justify-content: space-between; align-items: center; gap: var(--space-xl); width: 100%");
+
+                    const readButton = document.createElement("app-button");
+
+                    readButton.setAttribute("label", "read");
+                    readButton.setAttribute("appearance", "secondary");
+                    readButton.setAttribute("icon-right", "fas fa-external-link-square-alt");
+                    readButton.setAttribute("type", "link");
+                    readButton.setAttribute("href", articleUrl.href);
+
+                    buttonContainer.appendChild(readButton);
+                    footerContainer.appendChild(buttonContainer);
+
+                    card.setAttribute("footer", footerContainer.innerHTML);
+
+                    container.appendChild(card);
+                  } catch (error) {
+                    console.error("Unable to render individual Blogger post:", error);
                   }
-
-                  // Set body content
-                  card.setAttribute("body", bodyContainer.innerHTML);
-
-                  // Create footer content
-                  const footerContainer = document.createElement("div");
-                  const buttonContainer = document.createElement("div");
-                  buttonContainer.setAttribute("style", "display: inline-flex; flex-direction: row; justify-content: space-between; align-items: center; gap: var(--space-xl); width: 100%");
-
-                  // Create read button
-                  const readButton = document.createElement("app-button");
-                  readButton.setAttribute("label", "read");
-                  readButton.setAttribute("appearance", "secondary");
-                  readButton.setAttribute("icon-right", "fas fa-external-link-square-alt");
-                  readButton.setAttribute("type", "link");
-                  readButton.setAttribute("href", url);
-                  buttonContainer.appendChild(readButton);
-
-                  footerContainer.appendChild(buttonContainer);
-                  card.setAttribute("footer", footerContainer.innerHTML);
-
-                  container.appendChild(card);
                 });
 
                 return container.innerHTML;
               }
 
-              function handleBloggerData(data) {
-                const blogPostsHTML = generateBlogPostsHTML(data);
-                document.getElementById("blog-posts-container").innerHTML = blogPostsHTML;
-              }
+              (function () {
+                "use strict";
 
-              function fetchBloggerFeed(blogName) {
-                const script = document.createElement("script");
-                script.src = `https://${blogName}.blogspot.com/feeds/posts/default?alt=json-in-script&callback=handleBloggerData`;
-                document.head.appendChild(script);
-                script.onload = function () {
-                  this.remove();
+                const BLOG_NAME = "thetechdope";
+                const MAX_POSTS = 3;
+                const LOAD_TIMEOUT = 10000;
+
+                const SECTION_ID = "insights";
+                const CONTAINER_ID = "blog-posts-container";
+                const CALLBACK_NAME = "handleBloggerData";
+
+                const section = document.getElementById(SECTION_ID);
+                const container = document.getElementById(CONTAINER_ID);
+
+                if (!section || !container) {
+                  console.error("Blog section or container was not found.");
+                  return;
+                }
+
+                let script = null;
+                let timeoutId = null;
+                let settled = false;
+
+                // Keep the blog hidden until valid posts are rendered.
+                section.hidden = true;
+                container.replaceChildren();
+
+                function finish(success) {
+                  if (settled) return;
+
+                  settled = true;
+
+                  if (timeoutId !== null) {
+                    window.clearTimeout(timeoutId);
+                  }
+
+                  if (script) {
+                    script.remove();
+                  }
+
+                  delete window[CALLBACK_NAME];
+
+                  // Show or hide the Insights section.
+                  section.hidden = !success;
+
+                  // Hide or show only the divider immediately before Insights.
+                  const previousDivider = section.previousElementSibling;
+
+                  if (previousDivider?.tagName === "HR") {
+                    previousDivider.hidden = !success;
+                  }
+
+                  // Clear partially rendered content if loading failed.
+                  if (!success) {
+                    container.replaceChildren();
+                  }
+
+                  container.setAttribute("aria-busy", "false");
+                }
+
+                function handleBloggerData(data) {
+                  try {
+                    const entries = data?.feed?.entry;
+
+                    if (!Array.isArray(entries) || entries.length === 0) {
+                      finish(false);
+                      return;
+                    }
+
+                    // Use your existing renderer.
+                    const html = generateBlogPostsHTML({
+                      feed: {
+                        entry: entries.slice(0, MAX_POSTS),
+                      },
+                    });
+
+                    if (typeof html !== "string" || !html.trim()) {
+                      finish(false);
+                      return;
+                    }
+
+                    container.innerHTML = html;
+
+                    if (container.children.length === 0) {
+                      finish(false);
+                      return;
+                    }
+
+                    finish(true);
+                  } catch (error) {
+                    console.error("Unable to render Blogger posts:", error);
+                    finish(false);
+                  }
+                }
+
+                // Expose the JSONP callback globally.
+                window[CALLBACK_NAME] = handleBloggerData;
+
+                container.setAttribute("aria-busy", "true");
+
+                // Handle requests that never complete.
+                timeoutId = window.setTimeout(() => {
+                  console.error("Blogger feed request timed out.");
+                  finish(false);
+                }, LOAD_TIMEOUT);
+
+                script = document.createElement("script");
+
+                script.onerror = function () {
+                  console.error("Unable to load Blogger feed.");
+                  finish(false);
                 };
-              }
 
-              fetchBloggerFeed("thetechdope");
+                script.src = `https://${BLOG_NAME}.blogspot.com/feeds/posts/default` + `?alt=json-in-script&max-results=${MAX_POSTS}` + `&callback=${CALLBACK_NAME}`;
+
+                document.head.appendChild(script);
+              })();
             </script>
 
             <hr style="align-self: stretch; margin: 0px; border: none; border-top: 2px dashed var(--color-bw-text); height: 0px; background-color: transparent" />
@@ -933,7 +1160,7 @@
                     header="<app-text style='font-weight: bold; padding: 0px; height: auto !important;' size='l' text='Python Specialization'></app-text>"
                     body="
                     <app-text
-                      text='University of Michigen'
+                      text='University of Michigan'
                       icon-left='fa fa-building'
                       size='l'
                        style='font-weight: normal'

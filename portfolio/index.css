@@ -6,7 +6,8 @@
   left: 0px;
   z-index: 9999 !important;
   width: 100%;
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100dvh;
   background: var(--color-primary);
   align-items: center;
   justify-content: center;
@@ -38,14 +39,6 @@
   width: 25px;
   height: 25px;
   animation: spin 1s linear infinite;
-}
-@keyframes spin {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
 }
 
 .body {
@@ -98,7 +91,7 @@
   text-decoration: none !important;
   border: none !important;
   background-color: transparent !important;
-  cursor: hidden;
+  cursor: default;
   padding: var(--space-s);
 }
 .header-waving-hand:hover {
@@ -132,6 +125,11 @@
   gap: var(--space-m);
   flex-wrap: wrap;
   margin: var(--space-m) 0;
+}
+/* Respect hidden state for dynamically controlled sections and dividers. */
+.section-group[hidden],
+hr[hidden] {
+  display: none !important;
 }
 .section-about-body-company {
   display: flex;
@@ -232,6 +230,16 @@
   gap: var(--space-s);
   margin: auto;
   justify-content: space-between;
+}
+
+@media only screen and (max-width: 768px) {
+  .header-wrapper {
+    flex-wrap: wrap;
+  }
+
+  .header-right {
+    flex-wrap: wrap;
+  }
 }
 
 @media only screen and (max-width: 600px) {

@@ -1,68 +1,290 @@
-<!DOCTYPE html>
+<!doctype html>
 <html
-  lang="en"
+  lang="en-IN"
   data-theme="light"
 >
   <head>
-    <!-- If javascript is enabled in browser then redirect to main website -->
-    <script>
-      window.location = "/";
-    </script>
-
-    <!-- Meta tags -->
+    <!-- Character Encoding & Viewport -->
     <meta charset="utf-8" />
     <meta
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
       name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
     />
+
+    <!-- Primary Metadata -->
     <meta
       name="author"
       content="Baiju Dodhia"
-    />
-    <meta
-      name="color-scheme"
-      content="light"
     />
     <meta
       name="copyright"
       content="Baiju Dodhia"
     />
     <meta
-      name="description"
-      content="Software Engineer in JavaScript, Python and Web Development with great flexibility of learning and adapting to any programming language or technology."
-    />
-    <meta
       name="designer"
       content="Baiju Dodhia"
-    />
-    <meta
-      name="geo.region"
-      content="IN"
-    />
-    <meta
-      name="keywords"
-      content="baiju dodhia, software engineer, technology, startups, entrepreneur"
-    />
-    <meta
-      name="language"
-      content="EN"
     />
     <meta
       name="owner"
       content="Baiju Dodhia"
     />
+
+    <meta
+      name="color-scheme"
+      content="light"
+    />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+    />
+    <meta
+      name="geo.region"
+      content="IN"
+    />
+
+    <!-- SEO -->
+    <title>Baiju Dodhia | Senior Software Engineer at NVIDIA</title>
+
+    <meta
+      name="description"
+      content="A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains."
+    />
+
     <meta
       name="robots"
-      content="INDEX, FOLLOW"
+      content="index, follow, max-image-preview:large"
+    />
+
+    <!-- Canonical: Main Portfolio -->
+    <link
+      rel="canonical"
+      href="https://baijudodhia.github.io/"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:type"
+      content="website"
     />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      property="og:site_name"
+      content="Baiju Dodhia"
     />
-    <title>Baiju Dodhia | Software Engineer</title>
+    <meta
+      property="og:title"
+      content="Baiju Dodhia | Senior Software Engineer at NVIDIA"
+    />
+    <meta
+      property="og:description"
+      content="A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains."
+    />
+    <meta
+      property="og:locale"
+      content="en_IN"
+    />
+    <meta
+      property="og:url"
+      content="https://baijudodhia.github.io/"
+    />
+
+    <!-- X / Twitter Cards -->
+    <meta
+      name="twitter:card"
+      content="summary"
+    />
+    <meta
+      name="twitter:site"
+      content="@baijudodhia"
+    />
+    <meta
+      name="twitter:title"
+      content="Baiju Dodhia | Senior Software Engineer at NVIDIA"
+    />
+    <meta
+      name="twitter:description"
+      content="A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains."
+    />
+
+    <!-- Person, ProfilePage & Blog Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://baijudodhia.github.io/#profile",
+            "url": "https://baijudodhia.github.io/",
+            "name": "Baiju Dodhia | Senior Software Engineer at NVIDIA",
+            "inLanguage": "en-IN",
+            "mainEntity": {
+              "@id": "https://baijudodhia.github.io/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://baijudodhia.github.io/#person",
+            "name": "Baiju Dodhia",
+            "url": "https://baijudodhia.github.io/",
+            "jobTitle": "Senior Software Engineer",
+            "description": "A Senior Software Engineer at NVIDIA, focused on Applied AI and Platform Engineering in the semiconductor industry, with previous experience building resilient, multi-tenant SaaS and KYC platforms for fintech and regulated domains.",
+            "mainEntityOfPage": {
+              "@id": "https://baijudodhia.github.io/#profile"
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "NVIDIA",
+              "url": "https://www.nvidia.com/"
+            },
+            "knowsAbout": [
+              "Applied AI",
+              "Platform Engineering",
+              "Semiconductors",
+              "Backend Engineering",
+              "Software Engineering",
+              "Agentic AI",
+              "SaaS Platforms",
+              "Python",
+              "JavaScript",
+              "Microservices",
+              "Multi-Tenant Architecture",
+              "Cloud Architecture",
+              "FinTech",
+              "KYC Platforms"
+            ],
+            "sameAs": ["https://www.linkedin.com/in/baijudodhia/", "https://github.com/baijudodhia", "https://peerlist.io/baijudodhia", "https://x.com/baijudodhia"]
+          },
+          {
+            "@type": "Blog",
+            "@id": "https://thetechdope.blogspot.com/#blog",
+            "name": "The Tech Dope",
+            "url": "https://thetechdope.blogspot.com/",
+            "sameAs": ["https://baijudodhia.github.io/blog/"],
+            "author": {
+              "@id": "https://baijudodhia.github.io/#person"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Favicons -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://baijudodhia.github.io/assets/favicons/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="https://baijudodhia.github.io/assets/favicons/favicon-16x16.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://baijudodhia.github.io/assets/favicons/favicon-32x32.png"
+    />
+
+    <meta
+      name="msapplication-TileColor"
+      content="#da532c"
+    />
+
+    <!-- Fonts -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Existing Design System -->
+    <link
+      rel="stylesheet"
+      href="https://baijudodhia.github.io/lib/dist/index.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://baijudodhia.github.io/portfolio/index.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://baijudodhia.github.io/main.css"
+    />
+
+    <!-- Minimal Fallback-Specific Styling -->
+    <style>
+      .main-content {
+        flex: 1;
+      }
+
+      .fallback-content {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+        max-width: 760px;
+      }
+
+      .fallback-title {
+        margin: 0;
+        color: var(--color-primary);
+        font-size: var(--font-size-xxxxl, 2rem);
+        line-height: 1.3;
+      }
+
+      .fallback-description {
+        margin: 0;
+        line-height: 1.8;
+      }
+
+      .fallback-section {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+      }
+
+      .fallback-section h3 {
+        margin: 0;
+      }
+
+      .fallback-section p {
+        margin: 0;
+        line-height: 1.7;
+      }
+
+      .fallback-link {
+        display: inline-block;
+        color: var(--color-primary);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .fallback-link:hover {
+        text-decoration: underline;
+      }
+    </style>
+
+    <!-- Redirect JavaScript-Enabled Visitors -->
+    <script>
+      window.location.replace("https://baijudodhia.github.io/");
+    </script>
   </head>
 
-  <body>
-    <div>Please enable JavaScript to view the website.</div>
+  <body class="body">
+    <main class="main-content">
+      <h1>Baiju Dodhia | Senior Software Engineer at NVIDIA</h1>
+
+      <p>Please enable JavaScript to view the full portfolio.</p>
+
+      <a href="https://baijudodhia.github.io/"> Visit Full Portfolio → </a>
+    </main>
   </body>
 </html>

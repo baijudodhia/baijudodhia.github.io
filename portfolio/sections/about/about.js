@@ -18,10 +18,10 @@ class AboutComponent extends HTMLElement {
           </div>
         </h1>
         <div>
-          Platform & Backend Engineer building resilient, multi-tenant systems. Focused on scalable architecture, infrastructure reliability, and high-trust system design.
+          Focused on Applied AI and Platform Engineering, bringing experience in building scalable software systems across fintech and regulated domains.
         </div>
         <div class="about-profile">
-          Currently working as Senior Engineer at
+          Currently working as Senior Software Engineer at
           <app-button
             appearance="link"
             label="NVIDIA"
