@@ -65,7 +65,7 @@
                 {
                     "id": "backend-intern",
                     "profile": "Backend Software Development Intern",
-                    "fromDate": "Sept 2020",
+                    "fromDate": "Sep 2020",
                     "toDate": "Nov 2020",
                     "description": "<ul style=\"list-style-type: disc; margin-left: 0.5rem; padding-left: 1rem\"><li>Delivered three integrated web applications (customer, admin, delivery) with Node.js and Angular; integrated real-time messaging (PubNub), payments (Stripe), and document storage (MongoDB Atlas).</li></ul>"
                 }
